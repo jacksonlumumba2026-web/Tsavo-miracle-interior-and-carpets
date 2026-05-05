@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tsavo Miracle Interiors</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  position: sticky;
+  top: 0;
+  background: rgba(15,23,42,0.9);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 20px;
+  color: #38bdf8;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero .content {
+  background: rgba(0,0,0,0.6);
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.hero h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px 40px;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 15px;
+}
+
+.price {
+  color: #38bdf8;
+  margin-top: 5px;
+}
+
+/* CTA */
+.cta {
+  background: #38bdf8;
+  color: #000;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.cta h2 {
+  margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero h2 {
+    font-size: 28px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Tsavo Interiors</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="content">
+    <h2>Premium Interior Solutions</h2>
+    <p>Carpets • Blinds • Wallpapers • Curtains</p>
+    <button class="btn" onclick="scrollToProducts()">View Products</button>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <h2>Our Products</h2>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582582429416-55f1b4c59f08">
+      <div class="info">
+        <h3>Wall to Wall Carpet</h3>
+        <p class="price">KES 900 / m²</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6">
+      <div class="info">
+        <h3>SPC Floor Tiles</h3>
+        <p class="price">KES 2,100</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598300053653-b2f3b4c9c52b">
+      <div class="info">
+        <h3>Wallpapers</h3>
+        <p class="price">KES 1,850</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4">
+      <div class="info">
+        <h3>Window Films</h3>
+        <p class="price">KES 750</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3">
+      <div class="info">
+        <h3>Grass Carpet</h3>
+        <p class="price">KES 850</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+      <div class="info">
+        <h3>Curtains</h3>
+        <p class="price">From KES 900</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>Ready to Transform Your Space?</h2>
+  <p>Call or WhatsApp us today</p>
+  <button class="btn" onclick="callNow()">Call Now</button>
+</section>
+
+<footer>
+  <p>© 2026 Tsavo Miracle Interiors</p>
+</footer>
+
+<script>
+function scrollToProducts() {
+  document.getElementById('products').scrollIntoView({behavior:'smooth'});
+}
+
+function callNow() {
+  window.location.href = "tel:+254793481973";
+}
+</script>
+
+</body>
+</html>
